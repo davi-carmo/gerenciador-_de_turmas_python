@@ -24,6 +24,7 @@ class Professores:
             'classes': self.classes
         }
     
+
     @classmethod
     def carregar_banco(cls):
         if not os.path.exists(cls.arquivo):

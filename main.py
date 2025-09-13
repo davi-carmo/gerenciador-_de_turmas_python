@@ -31,7 +31,6 @@ def menu_bem_vindo():
 
     for i,x in enumerate(boasVindas):
         num = (len(boasVindas)-1)//2
-        #print(num)
         if i== num:
             
             blocoDeEnfeite = blocoDeEnfeite+"+++++++"
@@ -44,10 +43,12 @@ def menu_bem_vindo():
 
     print("Bancos de dados disponiveis:")
 
-    bancosDeDados = ["professores", "alunos", "aulas"]
+    bancosDeDados = ["professores", "alunos", "aulas","materias"]
 
     for x in bancosDeDados:
 
         if os.path.exists(f"{x}.txt"):
             print(x.capitalize())
+
+print("Rafel praga")
 
